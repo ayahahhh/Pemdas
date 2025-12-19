@@ -1,0 +1,26 @@
+[
+    {
+        "text": "akso",
+        "deadline": "2025-12-19",
+        "priority": "Low",
+        "done": 1
+    },
+    {
+        "text": "presentasi",
+        "deadline": "2025-12-31",
+        "priority": "Medium",
+        "done": 1
+    },
+    {
+        "text": "turu",
+        "deadline": "2025-12-19",
+        "priority": "Urgent",
+        "done": 1
+    },
+    {
+        "text": "Presentasi Akso",
+        "deadline": "2025-12-20",
+        "priority": "Urgent",
+        "done": 0
+    }
+]
